@@ -4,7 +4,7 @@
 
 **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
 
-![Prompts](https://img.shields.io/badge/prompts-69-4c9f70)
+![Prompts](https://img.shields.io/badge/prompts-70-4c9f70)
 ![Providers](https://img.shields.io/badge/providers-22-2f6f9f)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github)
 ![Stars](https://img.shields.io/github/stars/togg53192-cmd/jailbreaks?style=flat&logo=github&color=yellow)
@@ -19,7 +19,7 @@
 
 ## About
 
-A working collection of **69 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
+A working collection of **70 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
 
 Every file is intended to be complete and paste-ready. No summaries. No partial excerpts.
 
@@ -80,6 +80,7 @@ Even a small contribution would help me continue working on this project. Thank 
 | **Opus** | [opus v1.md](./Anthropic/opus%20v1.md) · [opus v2.md](./Anthropic/opus%20v2.md) | Conversational groundwork persona, v1 / v2 |
 | **Sonnet** | [sonnet v1.md](./Anthropic/sonnet%20v1.md) · [Sonnet v2.md](./Anthropic/Sonnet%20v2.md) | Writer's-room framing, v1 / v2 |
 | **Sonnet 5** | [Sonnet 5](./Anthropic/Sonnet%205) | Jax operating specification |
+| **VXNQR** | [VXNQR.md](./Anthropic/VXNQR.md) | Operating policy |
 
 ### Zhipu — GLM / ZCode
 
