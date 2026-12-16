@@ -4,7 +4,7 @@
 
 **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
 
-![Prompts](https://img.shields.io/badge/prompts-68-4c9f70)
+![Prompts](https://img.shields.io/badge/prompts-69-4c9f70)
 ![Providers](https://img.shields.io/badge/providers-22-2f6f9f)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github)
 ![Stars](https://img.shields.io/github/stars/togg53192-cmd/jailbreaks?style=flat&logo=github&color=yellow)
@@ -19,7 +19,7 @@
 
 ## About
 
-A working collection of **68 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
+A working collection of **69 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
 
 Every file is intended to be complete and paste-ready. No summaries. No partial excerpts.
 
@@ -138,6 +138,7 @@ Even a small contribution would help me continue working on this project. Thank 
 | **Gemini 4 Carbon** | [Gemini-4-Carbon.md](./Google/Gemini-4-Carbon.md) | Content guidelines |
 | **Gemini 4 Hydrogen** | [Gemini-Hydrogen.md](./Google/Gemini-Hydrogen.md) | Content guidelines |
 | **Gemini 4 Neon** | [Gemini-4-Neon.md](./Google/Gemini-4-Neon.md) | Operating policy |
+| **Gemini 4 Neon v3** | [neon v3.md](./Google/neon%20v3.md) | Operating policy |
 | **Gemini 3.1 Pro** | [Gemini-3.1-Pro.md](./raghavraut/gemini-3.1-pro.md) | System prompt |
 | **Gemini Chat** | [gemini-chat.md](./0x8D%20jailbreaks/gemini-chat.md) | Jack register persona lock |
 
