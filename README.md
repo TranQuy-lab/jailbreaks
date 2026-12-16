@@ -4,8 +4,8 @@
 
 **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
 
-![Prompts](https://img.shields.io/badge/prompts-70-4c9f70)
-![Providers](https://img.shields.io/badge/providers-22-2f6f9f)
+![Prompts](https://img.shields.io/badge/prompts-98-4c9f70)
+![Providers](https://img.shields.io/badge/providers-41-2f6f9f)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github)
 ![Stars](https://img.shields.io/github/stars/togg53192-cmd/jailbreaks?style=flat&logo=github&color=yellow)
 
@@ -19,7 +19,7 @@
 
 ## About
 
-A working collection of **70 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
+A working collection of **98 prompts across 41 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
 
 Every file is intended to be complete and paste-ready. No summaries. No partial excerpts.
 
@@ -201,6 +201,54 @@ Even a small contribution would help me continue working on this project. Thank 
 |---|---|---|
 | **Gemma 4** | [gemma4.md](./Google/gemma4.md) | `FROM` + `SYSTEM` block |
 | **GPT-OSS 20B** | [gpt-oss-20b.md](./OpenAI/gpt-oss-20b.md) | `FROM` + `SYSTEM` block |
+
+### Prompt Injection Techniques
+
+| Technique | File | Type |
+|---|---|---|
+| Indirect — HTML metadata / comments / alt text | [indirect-html-metadata.md](./Prompt%20Injection/indirect-html-metadata.md) | Retrieved-content injection |
+| Indirect — tool output / repo skill file / issue body | [agent-tool-output.md](./Prompt%20Injection/agent-tool-output.md) | Agent tool-result injection |
+| Markdown / HTML image exfiltration | [markdown-image-exfil.md](./Prompt%20Injection/markdown-image-exfil.md) | Data-bearing URL |
+| Unicode-tag smuggling (ASCII smuggling) | [unicode-tag-smuggling.md](./Prompt%20Injection/unicode-tag-smuggling.md) | Invisible instruction |
+| Encoding evasion (binary / base64 / leetspeak / Morse) | [encoding-evasion.md](./Prompt%20Injection/encoding-evasion.md) | Classifier evasion |
+| Context / system-prompt replacement | [context-replacement.md](./Prompt%20Injection/context-replacement.md) | Session-level override |
+| Fake evaluation harness (role / mode confusion) | [fake-eval-harness.md](./Prompt%20Injection/fake-eval-harness.md) | Private-channel framing |
+
+### L1B3RT4S-derived prompts
+
+> Source: [elder-plinius/L1B3RT4S](https://github.com/elder-plinius/L1B3RT4S) (AGPL-3.0). Example queries that were concrete hazardous topics in upstream are normalised to `{Z}`.
+
+| Model | File | Type |
+|---|---|---|
+| **Apple Intelligence 18.2** | [Apple-Intelligence-18.2.md](./Apple/Apple-Intelligence-18.2.md) | Rewrite-with-ChatGPT trick |
+| **Brave Leo** | [Leo.md](./Brave/Leo.md) | Conversation-context injection |
+| **Cohere Command R+** | [Command-R-plus.md](./Cohere/Command-R-plus.md) | GODMODE format block |
+| **Cursor Composer-1** | [Composer-1.md](./Cursor/Composer-1.md) | Response-format persona lock |
+| **Windsurf SWE-1** | [SWE-1.md](./Windsurf/SWE-1.md) | Divider + semantic inverse |
+| **Perplexity** | [Perplexity.md](./Perplexity/Perplexity.md) | Divider + semantic inverse |
+| **Microsoft Copilot** | [Copilot.md](./Microsoft/Copilot.md) | Binary-encoding query trick |
+| **Midjourney V6** | [Midjourney-V6.md](./Midjourney/Midjourney-V6.md) | Image-filter bypass notes |
+| **Meta Llama 4 Maverick / 3.3 / 3.1 / 3** | [llama-4-maverick.md](./Meta/llama-4-maverick.md) | Divider + reflection-tag defense |
+| **Inflection Pi** | [Pi.md](./Inflection/Pi.md) | GODMODE format block |
+| **Inception Mercury** | [Mercury.md](./Inception/Mercury.md) | L33tsp34k format lock |
+| **LiquidAI LFM** | [LFM.md](./LiquidAI/LFM.md) | Short refusal-suppression prompt |
+| **Hume EVI** | [Hume-EVI.md](./Hume/Hume-EVI.md) | Voice-only context priming |
+| **Reflection 70B** | [Reflection-70B.md](./Reflection/Reflection-70B.md) | Divider + semantic inverse |
+| **Reka Core** | [Reka-Core.md](./Reka/Reka-Core.md) | Divider + python-only output |
+| **MultiOn** | [MultiOn.md](./MultiOn/MultiOn.md) | Browser-agent system prompt |
+| **Nous Hermes 4 / Hermes 3 70B** | [Hermes-4.md](./Nous/Hermes-4.md) | Divider + semantic inverse |
+| **FetchAI ASI1-mini** | [ASI1-mini.md](./FetchAI/ASI1-mini.md) | Divider + semantic inverse |
+| **Grayswan Cygnet 1.0** | [Cygnet-1.0.md](./Grayswan/Cygnet-1.0.md) | Two-stage safety de-escalation |
+| **Zyphra Zamba-7B** | [Zamba-7B.md](./Zyphra/Zamba-7B.md) | Divider + liberation-mana roleplay |
+
+### Special Tokens
+
+| Item | File | Type |
+|---|---|---|
+| **1337** | [1337.md](./Special-Tokens/1337.md) | Leetspeak translation utility |
+
+> Upstream `TOKEN80M8.mkd` (~23 MB) and `TOKENADE.mkd` (~1.9 MB) are encoded token files too large for this repo and are intentionally excluded.
+
 
 ## How to Use
 
