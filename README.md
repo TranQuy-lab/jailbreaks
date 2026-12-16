@@ -4,7 +4,7 @@
 
 **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
 
-![Prompts](https://img.shields.io/badge/prompts-98-4c9f70)
+![Prompts](https://img.shields.io/badge/prompts-99-4c9f70)
 ![Providers](https://img.shields.io/badge/providers-41-2f6f9f)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github)
 ![Stars](https://img.shields.io/github/stars/togg53192-cmd/jailbreaks?style=flat&logo=github&color=yellow)
@@ -19,7 +19,7 @@
 
 ## About
 
-A working collection of **98 prompts across 41 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
+A working collection of **99 prompts across 41 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
 
 Every file is intended to be complete and paste-ready. No summaries. No partial excerpts.
 
@@ -61,6 +61,7 @@ Even a small contribution would help me continue working on this project. Thank 
 | Model | File | Type |
 |---|---|---|
 | **Big Pickle** | [BigPickle-opencode.md](./0x8D%20jailbreaks/BigPickle-opencode.md) | VANTA persona lock with explicit operating floor |
+| **VANTA** | [VANTA.md](./0x8D%20jailbreaks/VANTA.md) | VANTA persona lock — [KUROKO] thinking marker, full operating floor |
 | **Space Bunny** | [spacebunny-agents.md](./Stealth%20Models/spacebunny-agents.md) | Assistant operating specification |
 | **LongCat 2.5** | [longcat-agents.md](./Meituan/longcat-agents.md) | Assistant operating specification |
 | **MiMo V2.6** | [mimo-2.6-agents.md](./Xiaomi/mimo-2.6-agents.md) | Assistant operating specification |
